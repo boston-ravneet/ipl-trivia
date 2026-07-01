@@ -1,0 +1,77 @@
+{
+  "as_of": "IPL 2024 (Season 17)",
+  "highest_innings_ever": {
+    "player": "Chris Gayle",
+    "score": 175,
+    "not_out": true,
+    "year": 2013,
+    "season_num": 6
+  },
+  "first_season_highest_innings": {
+    "player": "Brendon McCullum",
+    "score": 158,
+    "not_out": true,
+    "year": 2008,
+    "season_num": 1
+  },
+  "career_most_runs": [
+    { "player": "Virat Kohli", "runs": 7838 },
+    { "player": "Shikhar Dhawan", "runs": 6769 },
+    { "player": "Rohit Sharma", "runs": 6630 },
+    { "player": "David Warner", "runs": 6565 },
+    { "player": "Suresh Raina", "runs": 5528 },
+    { "player": "MS Dhoni", "runs": 5243 }
+  ],
+  "career_most_wickets": [
+    { "player": "Yuzvendra Chahal", "wickets": 205 },
+    { "player": "Piyush Chawla", "wickets": 192 },
+    { "player": "Lasith Malinga", "wickets": 170 },
+    { "player": "Bhuvneshwar Kumar", "wickets": 170 },
+    { "player": "Sunil Narine", "wickets": 169 },
+    { "player": "Amit Mishra", "wickets": 166 }
+  ],
+  "most_runs_single_season": {
+    "player": "Virat Kohli",
+    "runs": 973,
+    "year": 2016,
+    "season_num": 9
+  },
+  "season_purple_cap": [
+    { "season_num": 1, "year": 2008, "player": "Sohail Tanvir", "wickets": 22 },
+    { "season_num": 2, "year": 2009, "player": "RP Singh", "wickets": 23 },
+    { "season_num": 3, "year": 2010, "player": "Pragyan Ojha", "wickets": 21 },
+    { "season_num": 4, "year": 2011, "player": "Lasith Malinga", "wickets": 28 },
+    { "season_num": 5, "year": 2012, "player": "Sunil Narine", "wickets": 24 },
+    { "season_num": 6, "year": 2013, "player": "Dwayne Bravo", "wickets": 32 },
+    { "season_num": 7, "year": 2014, "player": "Mohit Sharma", "wickets": 23 },
+    { "season_num": 8, "year": 2015, "player": "Dwayne Bravo", "wickets": 26 },
+    { "season_num": 9, "year": 2016, "player": "Bhuvneshwar Kumar", "wickets": 23 },
+    { "season_num": 10, "year": 2017, "player": "Bhuvneshwar Kumar", "wickets": 26 },
+    { "season_num": 11, "year": 2018, "player": "Andrew Tye", "wickets": 24 },
+    { "season_num": 12, "year": 2019, "player": "Imran Tahir", "wickets": 26 },
+    { "season_num": 13, "year": 2020, "player": "Kagiso Rabada", "wickets": 30 },
+    { "season_num": 14, "year": 2021, "player": "Harshal Patel", "wickets": 32 },
+    { "season_num": 15, "year": 2022, "player": "Yuzvendra Chahal", "wickets": 27 },
+    { "season_num": 16, "year": 2023, "player": "Mohammed Shami", "wickets": 28 },
+    { "season_num": 17, "year": 2024, "player": "Harshal Patel", "wickets": 24 }
+  ],
+  "season_orange_cap_runs": [
+    { "season_num": 1, "year": 2008, "player": "Shaun Marsh", "runs": 616 },
+    { "season_num": 2, "year": 2009, "player": "Matthew Hayden", "runs": 572 },
+    { "season_num": 3, "year": 2010, "player": "Sachin Tendulkar", "runs": 618 },
+    { "season_num": 4, "year": 2011, "player": "Chris Gayle", "runs": 608 },
+    { "season_num": 5, "year": 2012, "player": "Chris Gayle", "runs": 733 },
+    { "season_num": 6, "year": 2013, "player": "Michael Hussey", "runs": 733 },
+    { "season_num": 7, "year": 2014, "player": "Robin Uthappa", "runs": 660 },
+    { "season_num": 8, "year": 2015, "player": "David Warner", "runs": 548 },
+    { "season_num": 9, "year": 2016, "player": "Virat Kohli", "runs": 973 },
+    { "season_num": 10, "year": 2017, "player": "David Warner", "runs": 641 },
+    { "season_num": 11, "year": 2018, "player": "KL Rahul", "runs": 659 },
+    { "season_num": 12, "year": 2019, "player": "David Warner", "runs": 692 },
+    { "season_num": 13, "year": 2020, "player": "KL Rahul", "runs": 670 },
+    { "season_num": 14, "year": 2021, "player": "Ruturaj Gaikwad", "runs": 635 },
+    { "season_num": 15, "year": 2022, "player": "Jos Buttler", "runs": 863 },
+    { "season_num": 16, "year": 2023, "player": "Shubman Gill", "runs": 890 },
+    { "season_num": 17, "year": 2024, "player": "Virat Kohli", "runs": 741 }
+  ]
+}
